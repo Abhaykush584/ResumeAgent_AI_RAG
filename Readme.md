@@ -3,31 +3,13 @@
 
 ResumeAgent AI is a **full-stack AI-powered resume analysis platform** that acts as an elite Career Advisor. It performs deep Retrieval-Augmented Generation (RAG) by comparing a candidate's resume against a job description and generating **structured, highly-actionable career feedback**.
 
-It is designed as a **portfolio-grade engineering project** to showcase **Advanced Prompt Engineering, RAG implementation, full-stack development, serverless deployment, and CI/CD workflow design**.
+It is designed as a **portfolio-grade engineering project** to showcase ** Prompt Engineering, RAG implementation.
 
 ## Features
 
-- **Authentication:** Secure user accounts via JWT.
 - **Persistent Chat History:** Seamlessly revisit past resume analysis sessions saved in PostgreSQL.
 - **State-of-the-art RAG:** Extracts text from PDFs/DOCX, chunks it, embeds it via Gemini, and stores it in **Pinecone** for extremely fast, persistent semantic search.
-- **Cloud-Native Deployment:** Separated frontend (Vercel) and backend (Render) for infinite scalability and zero local port conflicts.
-
-## Tech Stack
-
-### Frontend
-- React + Vite
-- Tailwind CSS
-- Vercel (Hosting)
-
-### Backend
-- Python (Flask)
-- PostgreSQL (User & Chat Data)
-- Render (PaaS Hosting)
-
-### AI / LLM
-- Google Gemini API (Embeddings & Generation)
-- Pinecone (Cloud Vector Database)
-- LangChain
+- **Deployment:** Separated frontend (Vercel) and backend (Render) for scalability and avoid local port conflicts
 
 ## Architecture
 
@@ -89,13 +71,6 @@ Vercel (React Frontend)
    - `APP_API_KEY`: `(your Gemini API key)`
    - `PINECONE_API_KEY`: `(your Pinecone API key)`
    - `PINECONE_INDEX_NAME`: `resume2job-index`
-6. Click Deploy!
-
-### CI/CD Workflow
-Because we are utilizing Vercel and Render's native GitHub integrations, **CI/CD is handled automatically**. 
-Every time you `git push origin main`:
-1. Vercel detects the change and builds/deploys the React frontend.
-2. Render detects the change and builds/deploys the Flask backend.
 
 ## Author
 **Abhay Kush**
