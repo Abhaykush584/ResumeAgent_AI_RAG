@@ -1,11 +1,5 @@
 # ResumeAgent AI
 
-[![React](https://img.shields.io/badge/Frontend-React-61DAFB?logo=react&logoColor=white)](https://react.dev/)
-[![Flask](https://img.shields.io/badge/Backend-Flask-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Pinecone](https://img.shields.io/badge/Vector_DB-Pinecone-000000?logo=pinecone&logoColor=white)](https://www.pinecone.io/)
-[![Vercel](https://img.shields.io/badge/Hosting-Vercel-000000?logo=vercel&logoColor=white)](https://vercel.com/)
-[![Render](https://img.shields.io/badge/Hosting-Render-46E3B7?logo=render&logoColor=white)](https://render.com/)
 
 ResumeAgent AI is a **full-stack AI-powered resume analysis platform** that acts as an elite Career Advisor. It performs deep Retrieval-Augmented Generation (RAG) by comparing a candidate's resume against a job description and generating **structured, highly-actionable career feedback**.
 
